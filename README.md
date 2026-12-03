@@ -1,10 +1,12 @@
 # Data Professional Survey · Power BI
 
+> **Upgraded version (v2).** A refreshed edition of my earlier project, with clearer documentation, a business-focused write-up and tidied files.
+
 **A Power BI dashboard analysing 630 responses from people working in, or breaking into, data careers: roles, salaries, languages and job satisfaction.**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-dashboard-F2C811) ![Excel](https://img.shields.io/badge/Excel-data_prep-217346)
 
-![Dashboard screenshot](https://github.com/NamrataDatta04/Data-Professional-Survey-With-Power-BI/assets/87001240/66906676-3891-477a-b223-5f17c35f9fcd)
+![Dashboard screenshot](https://github.com/NamrataDatta04/Data-Professional-Survey-Power-BI/assets/87001240/66906676-3891-477a-b223-5f17c35f9fcd)
 
 ## The business question
 What does the data workforce look like, what do people earn, and **what are they least happy about**? These are useful questions for a hiring manager planning retention, or anyone choosing a data career.
