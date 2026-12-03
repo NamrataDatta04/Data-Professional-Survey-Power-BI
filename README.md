@@ -30,4 +30,4 @@ Open the `.pbix` in [Power BI Desktop](https://www.microsoft.com/power-platform/
 
 ---
 
-**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/namratadatta/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
+**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
