@@ -8,6 +8,9 @@
 
 ![Dashboard screenshot](https://github.com/NamrataDatta04/Data-Professional-Survey-Power-BI/assets/87001240/66906676-3891-477a-b223-5f17c35f9fcd)
 
+<img width="1326" height="742" alt="image" src="https://github.com/user-attachments/assets/7efd13aa-3429-431f-985a-a0ad791c4366" />
+
+
 ## The business question
 What does the data workforce look like, what do people earn, and **what are they least happy about**? These are useful questions for a hiring manager planning retention, or anyone choosing a data career.
 
